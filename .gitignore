@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+.DS_Store
+reports/screenshots/*.png
+reports/execution.log
